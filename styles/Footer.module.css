@@ -4,5 +4,6 @@
   text-align: center;
   padding: 20px 0;
   font-size: 0.9rem;
-  flex-shrink: 0; /* important for sticky footer */
+  /* flex-shrink: 0; important for sticky footer */
+  /* bottom: 0 */
 }
